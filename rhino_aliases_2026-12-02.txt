@@ -81,6 +81,7 @@ rad ! _Radius
 raiderlogin ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\raider_login_rhino.py"
 re ! _-RunPythonScript "C:\Dev\rhino-scripts\set_color_red.py"
 receipt ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\fab2d_receipt.py"
+relink ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\relink.py"
 ro ! _Rotate
 rp ! _RunPythonScript
 s ! _Scale1D
