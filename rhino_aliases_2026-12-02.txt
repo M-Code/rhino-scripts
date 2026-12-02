@@ -1,6 +1,7 @@
 ﻿3dp ! _-RunPythonScript "C:\Projects\raider-scripts\rhino-python\export-3dp.py"
 a ! _Angle _t
 ad ! _DimAngle
+balloon ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\balloon_ruids.py"
 bb ! _BoundingBox
 bs ! _BooleanSplit
 bu ! _BooleanUnion
@@ -22,6 +23,7 @@ dia ! _Diameter
 dotdrop ! _-RunPythonScript "C:\Projects\raider-scripts\rhino-python\dot-drop.py"
 dotwalk ! _-RunPythonScript "C:\Projects\raider-scripts\rhino-python\dot-walk.py"
 dr ! _DimRadius
+dwg ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\make_dwg.py"
 dx ! _Distribute _x
 dy ! _Distribute _y
 dz ! _Distribute _z
@@ -29,7 +31,9 @@ e ! _ExtrudeCrv
 eb ! _ExplodeBlock
 ec ! _EnableClippingPlane
 ed ! _ExtendDynamic
+eip ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\edit_in_place.py"
 ep ! _EditPythonScript
+eruid ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\export_ruid.py"
 es ! _ExtendSrf
 ex ! _Explode
 exs ! _ExtrudeSrf
@@ -55,12 +59,15 @@ mv ! _Move _vertical _pause 0
 mx ! _Mirror _x
 my ! _Mirror _y
 mz ! _Mirror _z
+nruid ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\name_part.py"
 o ! _Offset
 o3 ! _Orient3Pt
 oc ! _OffsetCrvOnSrf
+oruid ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\open_ruid.py"
 os ! _OffsetSrf
 p ! _Point
 pc ! _ProjectToCPlane
+pdf ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\shop_pdf.py"
 pj ! _Project
 pl ! _Plane p
 pp ! _PushPull
@@ -71,6 +78,7 @@ q ! _Length
 r ! _Rectangle p
 r3 ! _Rotate3D
 rad ! _Radius
+raiderlogin ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\raider_login_rhino.py"
 re ! _-RunPythonScript "C:\Dev\rhino-scripts\set_color_red.py"
 ro ! _Rotate
 rp ! _RunPythonScript
@@ -86,8 +94,10 @@ sl ! _SelLast
 sn ! _SelName
 so ! _SetObjectDisplayMode _m
 ss ! _ShowSelected
+stock ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\stock_rect.py"
 t ! _Trim
 te ! _Text
+title ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\title_sheet.py"
 to ! _TextObject
 u ! _Undo
 ug ! _Ungroup
