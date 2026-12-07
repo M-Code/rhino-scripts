@@ -9,11 +9,11 @@ Requires **Rhino 8** (it runs as Python 3, not IronPython). Units are inches and
 ## Run it
 
 - **Script Editor:** open `hatch_sim.py` and press Run.
-- **Command line:** `_-RunPythonScript "C:\Dev\rhino-scripts\hatch_sim\hatch_sim.py"`
+- **Command line:** `_-RunPythonScript "C:\Projects\personal\rhino-scripts\hatch_sim\hatch_sim.py"`
 - **Suggested alias** (Options > Aliases):
 
   ```
-  hs ! _-RunPythonScript "C:\Dev\rhino-scripts\hatch_sim\hatch_sim.py"
+  hs ! _-RunPythonScript "C:\Projects\personal\rhino-scripts\hatch_sim\hatch_sim.py"
   ```
 
 If the window is already open, running it again just brings the window to the front.
