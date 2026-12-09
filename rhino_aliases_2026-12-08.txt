@@ -9,11 +9,11 @@ bum ! _BooleanUnion _MergeAllCoplanarFaces
 c ! _Circle
 ca ! _Cap
 cc ! _CloseCrv
-cl ! _-RunPythonScript "C:\Dev\rhino-scripts\collapse_layers.py"
+cl ! _-RunPythonScript "C:\Projects\personal\rhino-scripts\collapse_layers.py"
 co ! _Connect
 cp ! _ClippingPlane
 d ! _Dim
-d3 ! _-RunPythonScript "C:\Dev\rhino-scripts\dim_3d.py"
+d3 ! _-RunPythonScript "C:\Projects\personal\rhino-scripts\dim_3d.py"
 da ! _DimAligned
 db ! _DupBorder
 dc ! _DisableClippingPlane
@@ -30,6 +30,7 @@ dz ! _Distribute _z
 e ! _ExtrudeCrv
 eb ! _ExplodeBlock
 ec ! _EnableClippingPlane
+ecutset ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\export_cut_set.py"
 ed ! _ExtendDynamic
 eip ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\edit_in_place.py"
 ep ! _EditPythonScript
@@ -46,7 +47,7 @@ gh ! _Grasshopper
 h ! _Hide
 hd ! _HideInDetail
 ho ! _HighlightObjectLayers
-hs ! _-RunPythonScript "C:\Dev\rhino-scripts\hatch_sim\hatch_sim.py"
+hs ! _-RunPythonScript "C:\Projects\personal\rhino-scripts\hatch_sim\hatch_sim.py"
 i ! _Isolate
 ic ! _InterpCrv
 ihd ! _Invert _HideInDetail
@@ -79,7 +80,7 @@ r ! _Rectangle p
 r3 ! _Rotate3D
 rad ! _Radius
 raiderlogin ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\raider_login_rhino.py"
-re ! _-RunPythonScript "C:\Dev\rhino-scripts\set_color_red.py"
+re ! _-RunPythonScript "C:\Projects\personal\rhino-scripts\set_color_red.py"
 receipt ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\fab2d_receipt.py"
 relink ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\relink.py"
 ro ! _Rotate
@@ -96,6 +97,8 @@ sl ! _SelLast
 sn ! _SelName
 so ! _SetObjectDisplayMode _m
 ss ! _ShowSelected
+starlayers ! _-RunPythonScript "C:\Projects\personal\rhino-scripts\build_starboard_layers.py"
+transominsert ! _-RunPythonScript "C:\Projects\personal\transom-insert-generator\generate_transom_insert.py"
 stock ! _-RunPythonScript "C:\Projects\raider-scripts\ruid\stock_rect.py"
 t ! _Trim
 te ! _Text
@@ -108,6 +111,6 @@ v ! _Volume
 w ! _ToggleLeftSidebar
 wc ! _WireCut
 ww ! _ToggleRightSidebar
-y ! _-RunPythonScript "C:\Dev\rhino-scripts\move_to_layer.py"
+y ! _-RunPythonScript "C:\Projects\personal\rhino-scripts\move_to_layer.py"
 z '_Zoom
 zw '_ZoomWindow
